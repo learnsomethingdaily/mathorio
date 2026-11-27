@@ -1,0 +1,10 @@
+{
+  "name": "mathorio",
+  "version": "1.0.0",
+  "description": "Math lessons with clear examples and a daily math challenge, from first steps to algebra.",
+  "mcpServers": {
+    "mathorio": {
+      "httpUrl": "https://mathorio.com/mcp"
+    }
+  }
+}
