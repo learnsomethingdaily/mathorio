@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mathorio": {
+      "type": "http",
+      "url": "https://mathorio.com/mcp"
+    }
+  }
+}
